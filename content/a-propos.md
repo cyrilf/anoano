@@ -21,7 +21,7 @@ C'est encore un peu le chantier, mais si tu veux me contacter, tu peux écrire �
 
 :icon{name='noto-folded-hands'} Un grand **GRAND** merci :
 
-- à Sam d'[Otoko](https://samflam.notion.site/samflam/Otoko-Contraception-autonome-93fd30b3034d465096fc939959ce01d8) pour l'inspiration de ce site, ses valeurs et ses ateliers.
+- à Sam d'[Otoko](https://otoko.co) pour l'inspiration de ce site, ses valeurs et ses ateliers.
 - à Maxime de [Thoreme](https://thoreme.com) pour avoir lancé quelque chose de grand avec l'Andro-switch.
 - aux pionier.re.s de la contraception masculine.
 - à toi ! :icon{name='noto-waving-hand'}

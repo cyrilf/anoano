@@ -118,7 +118,7 @@
               <div>
                 Tu peux
                 <a
-                  href="https://samflam.notion.site/samflam/Tutoriel-Silicone-3bac4b5a6a254ba9bab7c9ec88f7ef35"
+                  href="https://wiki.otoko.co/Fabrique-ton-anneau-2fc5cb0941c8402699a50aacfe805ffd"
                   target="_blank"
                   >suivre ce tuto</a
                 >
@@ -130,7 +130,7 @@
               </div>
               <div>
                 Toutes
-                <a href="https://samflam.notion.site/Les-ateliers-d9de9241af564c2a877468af9d49d162" target="_blank"
+                <a href="https://wiki.otoko.co/Les-ateliers-de-fabrication-DIY-e19b1d58eea74f4ba23f8cb0c3725997" target="_blank"
                   >les informations sur ses ateliers sont ici</a
                 >.
               </div>
